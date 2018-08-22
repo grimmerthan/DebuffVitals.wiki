@@ -8,9 +8,10 @@ The current functionality is:
 Installation instructions:
 1. get the DebuffVitals_0.8alpha.zip file from (download icon is in the upper right corner) https://drive.google.com/open?id=1Gh7irhUt10fdhtKrOik6_3fU9Tl6m3DJ 
 2. unzip the file into Lotro's plugin folder, commonly at: ...\Documents\The Lord of the Rings Online\Plugins so that the folder structure looks like : ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\<files.lua>
-3. refresh plugins
-4. load plugin
-5. target mobs and try it out!
+3. if not already installed, install "Turbine Classes and Examples" from https://www.lotrointerface.com/downloads/info1012-TurbineClassesandExamples.html
+4. refresh plugins
+5. load plugin
+6. target mobs and try it out!
 
 Known behaviours and issues:
 1. Lua interfaces are innacurate when returning list of effects (debuffs/buffs).  Effect tracking may not be picked up as quickly as expected.
