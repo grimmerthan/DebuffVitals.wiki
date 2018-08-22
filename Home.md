@@ -6,7 +6,7 @@ The current functionality is:
 3. tracks specific debuffs on targets
 
 Installation instructions:
-1. get the DebuffVitals_0.8.1alpha.zip file from (download icon is in the upper right corner) https://drive.google.com/open?id=1Gh7irhUt10fdhtKrOik6_3fU9Tl6m3DJ
+1. get the DebuffVitals_0.8.1alpha.zip file from (download icon is in the upper right corner) https://drive.google.com/open?id=1cvKBxp60FR08ho9aebIq1S1AuOleaiy_
 2. unzip the file into Lotro's plugin folder, commonly at: ...\Documents\The Lord of the Rings Online\Plugins so that the folder structure looks like : ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\<files.lua>
 3. if not already installed, install "Turbine Classes and Examples" from https://www.lotrointerface.com/downloads/info1012-TurbineClassesandExamples.html
 4. refresh plugins
