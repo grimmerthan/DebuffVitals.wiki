@@ -6,7 +6,29 @@ The current functionality is:
 3) tracks specific debuffs on targets
 
 Installation instructions:
-1) get the DebuffVitals_#.zip file from ____
-2) unzip the file into Lotro's plugin folder, commonly at: ...\Documents\The Lord of the Rings Online\Plugins, so that the folder structure looks like : ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\<files.lua>
+1) get the DebuffVitals_0.8alpha.zip file from https://drive.google.com/open?id=1Gh7irhUt10fdhtKrOik6_3fU9Tl6m3DJ
+1.1) download icon is in the upper right corner
+2) unzip the file into Lotro's plugin folder, commonly at: 
+   ...\Documents\The Lord of the Rings Online\Plugins
+so that the folder structure looks like : 
+    ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\<files.lua>
 3) refresh plugins
 4) load plugin
+5) target mobs and try it out!
+
+Known behaviours and issues:
+1) Lua interfaces are innacurate when returning list of effects (debuffs/buffs).  Effect tracking may not be picked up as quickly as expected.
+2) If effects are changed outside of combat, eg, mobs change combat states like a target dummy resetting or boss phase, or a character changing trait trees and resetting marks, effect tracking is not be triggered until the next debuff is applied.
+
+Next up:
+1) bug fixing, please find some
+2) feedback 
+3) Find a way to track effect changes through different scenarios
+4) Track corruption counts, for specific boss fights
+5) Add a configuration GUI for different mob debuffs or possibly player buffs
+6) (future) localization
+
+Bugs and feedback:
+1) Send me a message on discord
+2) Send me a game mail
+3) Send me a message on lotrointerface @Grimmerthan
