@@ -6,12 +6,8 @@ The current functionality is:
 3. tracks specific debuffs on targets
 
 Installation instructions:
-1. get the DebuffVitals_0.8alpha.zip file from https://drive.google.com/open?id=1Gh7irhUt10fdhtKrOik6_3fU9Tl6m3DJ
-1.1. download icon is in the upper right corner
-2. unzip the file into Lotro's plugin folder, commonly at: 
-   ...\Documents\The Lord of the Rings Online\Plugins
-so that the folder structure looks like : 
-    ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\<files.lua>
+1. get the DebuffVitals_0.8alpha.zip file from (download icon is in the upper right corner) https://drive.google.com/open?id=1Gh7irhUt10fdhtKrOik6_3fU9Tl6m3DJ 
+2. unzip the file into Lotro's plugin folder, commonly at: ...\Documents\The Lord of the Rings Online\Plugins so that the folder structure looks like : ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\<files.lua>
 3. refresh plugins
 4. load plugin
 5. target mobs and try it out!
