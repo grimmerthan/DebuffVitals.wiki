@@ -29,3 +29,26 @@ Bugs and feedback:
 1. Send me a message on discord
 2. Send me a game mail
 3. Send me a message on lotrointerface @Grimmerthan
+
+Possible list of interesting debuffs:
+1. champion
+* rend
+2. burglar
+* reveal weakness
+* trick: enrage
+* trick: disable
+3. captain
+* revealing mark
+* telling mark
+* oathbreaker's shame
+4. runekeeper
+* essence of winter
+* <whatever the fire damage debuff is?>
+5. lore-master
+* fire-lore
+* wind-lore
+* sticky tar
+* ancient craft
+* (bear) shatter arms
+* (raven) benediction of the raven
+* warding knowledge
