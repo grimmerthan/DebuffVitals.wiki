@@ -4,6 +4,37 @@ The current functionality is:
 1. persistent tool-tipping for any number of targets
 2. tracks morale and power of targets
 3. tracks specific debuffs on targets
+* Common - Dazed
+* Common - Stunned
+* Common - Rooted
+* Common - Temporary State Immunity
+* Burglar - Addle
+* Burglar - A Small Snag
+* Burglar - Improved Trick: Disable
+* Burglar - Quite a Snag
+* Burglar - Reveal Weakness
+* Burglar - Trick: Enraged (Trick)
+* Captain - Armour Rend
+* Captain - Oathbreaker's Shame
+* Captain - Revealing Mark
+* Captain - Telling Mark
+* Champion - Rend
+* Hunter - Penetrating Shot
+* Lore-master - Ancient Craft
+* Lore-master - Benediction of the Raven
+* Lore-master - Fire-lore
+* Lore-master - Frost-lore
+* Lore-master - Knowledge of the Lore-master
+* Lore-master - Root Strike
+* Lore-master - ShatterArms
+* Lore-master - StickyTar: Fire Vulnerability
+* Lore-master - StickyTar: Slow
+* Lore-master - Warding Lore
+* Lore-master - Wind-lore
+* Runekeeper - Essence of Winter
+* Runekeeper - Flurry of Words
+* Warden - Diminished Target
+* Warden - Marked Target
 
 Installation instructions:
 1. get the DebuffVitals_0.9alpha.zip file from (download icon is in the upper right corner) [google drive](https://drive.google.com/open?id=1eJOewhjVgiu5rnuMqRomGwNI_2QF03s-)
