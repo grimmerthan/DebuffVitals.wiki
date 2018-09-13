@@ -2,7 +2,7 @@ DebuffVitals is a plugin for Lord Of The Rings Online.  The intent of this tool 
 
 The current functionality is:
 1. persistent tool-tipping for any number of targets
-2. tracks morale and power of targets
+2. track morale and power of targets
 3. various configuration options like load frames automatically, resize, and lock position
 4. tracks these debuffs on targets
 * Common - Dazed
@@ -43,18 +43,17 @@ The current functionality is:
 
 Installation instructions:
 1. get the DebuffVitals_0.9.5.beta1.zip file from (download icon is in the upper right corner) [google drive](https://drive.google.com/open?id=1r18YIL2KCyge1GIR-PHsRSMz1AtQl7D0)
-2. unzip the folder, and move 'Grimmerthan' into Lotro's plugin folder, commonly at: ...\Documents\The Lord of the Rings Online\Plugins so that the folder structure looks like : ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\ <files.lua>
+2. unzip the zipfile, and move 'Grimmerthan' into Lotro's plugin folder, commonly at: ...\Documents\The Lord of the Rings Online\Plugins so that the folder structure looks like : ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\ <files.lua>
 3. if not already installed, install "Turbine Classes and Examples" from https://www.lotrointerface.com/downloads/info1012-TurbineClassesandExamples.html (Plugin Compendium is easiest to use for this)
 4. refresh plugins
 5. load plugin
 6. target mobs and try it out!
 
-Options Panel
-There's an options panel, where one can set which effects to monitor.  Changes are applied and saved to plugindata on apply.
 
 Known behaviours and issues:
 1. Lua interfaces are inaccurate when returning list of effects (debuffs/buffs).  Effect tracking may not pick up an effect as quickly as expected.  This is most apparent when solo or when few effects are applied to a mob.
 2. If effects are changed outside of combat, eg, mobs change combat states like a target dummy resetting or boss phase, or a character changing trait trees and resetting marks, effect tracking is not be triggered until the next debuff is applied.
+3. "Stunned" doesn't come off of the effect bar sometimes.
 
 Next up:
 1. feedback 
