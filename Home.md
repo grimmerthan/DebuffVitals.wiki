@@ -45,9 +45,10 @@ Installation instructions:
 1. get the DebuffVitals_0.9.5.beta1.zip file from (download icon is in the upper right corner) [google drive](https://drive.google.com/open?id=1r18YIL2KCyge1GIR-PHsRSMz1AtQl7D0)
 2. unzip the zipfile, and move 'Grimmerthan' into Lotro's plugin folder, commonly at: ...\Documents\The Lord of the Rings Online\Plugins so that the folder structure looks like : ...\Documents\The Lord of the Rings Online\Plugins\Grimmerthan\DebuffVitals\ <files.lua>
 3. if not already installed, install "Turbine Classes and Examples" from https://www.lotrointerface.com/downloads/info1012-TurbineClassesandExamples.html (Plugin Compendium is easiest to use for this)
-4. refresh plugins
-5. load plugin
-6. target mobs and try it out!
+4. if there was an alpha version used, please also remove the pluginData file.  This is located at ...\Documents\The Lord of the Rings Online\PluginData\<user>\<server>\<character>\DebuffVitals.plugindata
+5. refresh plugins
+6. load plugin
+7. target mobs and try it out!
 
 
 Known behaviours and issues:
